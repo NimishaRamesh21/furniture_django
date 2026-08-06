@@ -1,0 +1,79 @@
+{% load static %}
+<section class="interiors-section py-5">
+    <div class="container">
+
+        <!-- Title -->
+        <div class="row mb-4">
+            <div class="col-lg-6">
+                <h2 class="interiors-title">
+                    Some of the interiors that we<br>provide for you
+                </h2>
+            </div>
+        </div>
+
+        <div class="row align-items-start">
+            <!-- LEFT IMAGE -->
+            <div class="col-lg-7 interiors-left">
+                <div class="interiors-hero-wrapper">
+                    <img src="{% static 'images/interior-main.png' %}"
+                         alt="Interior"
+                         class="interiors-hero-img">
+
+                    <!-- arrows -->
+                    <div class="interiors-slider-controls">
+                        <button class="interiors-slider-btn">&#8592;</button>
+                        <button class="interiors-slider-btn">&#8594;</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-lg-5 interiors-right">
+
+                <div class="interior-item">
+                    <div class="interior-thumb">
+                        <img src="{% static 'images/living.png' %}">
+                    </div>
+                    <div class="interior-text">
+                        <h4>Living Room</h4>
+                        <p>
+                            As one of the most-frequented spots in the home,
+                            a living room sets the tone for the rest of the house.
+                        </p>
+                        <a href="#" class="interior-link">Read More <span>›</span></a>
+                    </div>
+                </div>
+
+                <div class="interior-item">
+                    <div class="interior-thumb">
+                        <img src="{% static 'images/bedroom.png' %}">
+                    </div>
+                    <div class="interior-text">
+                        <h4>Bedroom</h4>
+                        <p>
+                            Unleash your creativity to make not only comfortable
+                            but also a pleasant place to start and end your day.
+                        </p>
+                        <a href="#" class="interior-link">Read More <span>›</span></a>
+                    </div>
+                </div>
+
+                <div class="interior-item">
+                    <div class="interior-thumb">
+                        <img src="{% static 'images/office.png' %}">
+                    </div>
+                    <div class="interior-text">
+                        <h4>Office</h4>
+                        <p>
+                            Home office ideas maximized for efficiency,
+                            optimized for space, and comfort.
+                        </p>
+                        <a href="#" class="interior-link">Read More <span>›</span></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>

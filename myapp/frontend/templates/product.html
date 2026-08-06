@@ -1,0 +1,51 @@
+
+{% load static %}
+
+
+<section id="product" class="products-section py-5">
+    <div class="container">
+
+        <div class="products-header">
+            <h2>Products</h2>
+            <a href="#" class="see-all">See All <span>›</span></a>
+        </div>
+
+        <ul class="product-filters">
+            <li class="active">All</li>
+            <li>Bed</li>
+            <li>Chair</li>
+            <li>Light</li>
+            <li>Sofa</li>
+        </ul>
+
+        <div class="products-grid">
+
+            <div class="product-card">
+                <h4>Glossy Cube</h4>
+                <img src="{% static 'images/chai1.png' %}">
+                <span class="price">Rp 400.000</span>
+            </div>
+
+            <div class="product-card">
+                <h4>Floor Monolamp</h4>
+                <img src="{% static 'images/lamp.png' %}">
+                <span class="price">Rp 210.000</span>
+            </div>
+            <div class="product-card">
+                <h4>Chair</h4>
+                <img src="{% static 'images/chair.png' %}">
+                <span class="price">Rp 400.000</span>
+            </div>
+
+            <div class="product-card">
+                <h4>Bed</h4>
+                <img src="{% static 'images/bed.png' %}">
+                <span class="price">Rp 400.000</span>
+            </div>
+
+
+        </div>
+
+    </div>
+</section>
+
