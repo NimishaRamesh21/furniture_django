@@ -1,3 +1,6 @@
 django
 pymysql
 Pillow
+gunicorn
+whitenoise
+dj-database-url
