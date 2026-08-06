@@ -16,3 +16,11 @@ os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'backend.settings')
 application = get_wsgi_application()
 app = application
 
+# Run migrations automatically on startup
+try:
+    from django.core.management import call_command
+    call_command('migrate', interactive=False)
+except Exception as e:
+    print("Startup migration error:", e)
+
+
